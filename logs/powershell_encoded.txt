@@ -1,0 +1,66 @@
++ System 
+
+  - Provider 
+
+   [ Name]  Microsoft-Windows-Sysmon 
+   [ Guid]  {5770385f-c22a-43e0-bf4c-06f5698ffbd9} 
+ 
+   EventID 1 
+ 
+   Version 5 
+ 
+   Level 4 
+ 
+   Task 1 
+ 
+   Opcode 0 
+ 
+   Keywords 0x8000000000000000 
+ 
+  - TimeCreated 
+
+   [ SystemTime]  2025-12-14T13:27:41.4993361Z 
+ 
+   EventRecordID 4697 
+ 
+   Correlation 
+ 
+  - Execution 
+
+   [ ProcessID]  3584 
+   [ ThreadID]  4164 
+ 
+   Channel Microsoft-Windows-Sysmon/Operational 
+ 
+   Computer Windows_Lab 
+ 
+  - Security 
+
+   [ UserID]  S-1-5-18 
+ 
+
+- EventData 
+
+  RuleName - 
+  UtcTime 2025-12-14 13:27:41.390 
+  ProcessGuid {cc60d22a-bb4d-693e-8401-000000000d00} 
+  ProcessId 2136 
+  Image C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe 
+  FileVersion 10.0.26100.5074 (WinBuild.160101.0800) 
+  Description Windows PowerShell 
+  Product Microsoft® Windows® Operating System 
+  Company Microsoft Corporation 
+  OriginalFileName PowerShell.EXE 
+  CommandLine "C:\WINDOWS\system32\WindowsPowerShell\v1.0\PowerShell.exe" -NoProfile -ExecutionPolicy Bypass -EncodedCommand RwBlAHQALQBEAGEAdABlAA== 
+  CurrentDirectory C:\Users\ergin\ 
+  User Windows_Lab\ergin 
+  LogonGuid {cc60d22a-b189-693e-8777-020000000000} 
+  LogonId 0x27787 
+  TerminalSessionId 1 
+  IntegrityLevel Medium 
+  Hashes MD5=A97E6573B97B44C96122BFA543A82EA1,SHA256=0FF6F2C94BC7E2833A5F7E16DE1622E5DBA70396F31C7D5F56381870317E8C46,IMPHASH=AFACF6DC9041114B198160AAB4D0AE77 
+  ParentProcessGuid {cc60d22a-b195-693e-7d00-000000000d00} 
+  ParentProcessId 4868 
+  ParentImage C:\Windows\explorer.exe 
+  ParentCommandLine C:\WINDOWS\Explorer.EXE 
+  ParentUser Windows_Lab\ergin 

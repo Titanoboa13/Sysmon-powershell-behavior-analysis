@@ -1,0 +1,11 @@
++ System 
+- Provider 
+[ Name] Microsoft-Windows-Sysmon 
+[ Guid] {5770385f-c22a-43e0-bf4c-06f5698ffbd9} 
+EventID 1 
+Version 5 
+Level 4 
+Task 1 
+Opcode 0 
+Keywords 0x8000000000000000 
+- TimeCreated [ SystemTime] 2025-12-14T09:05:06.7545903Z EventRecordID 4027 Correlation - Execution [ ProcessID] 3236 [ ThreadID] 3148 Channel Microsoft-Windows-Sysmon/Operational Computer Windows_Lab - Security [ UserID] S-1-5-18 - EventData RuleName - UtcTime 2025-12-14 09:05:06.742 ProcessGuid {cc60d22a-7dc2-693e-4001-000000000c00} ProcessId 3988 Image C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe FileVersion 10.0.26100.5074 (WinBuild.160101.0800) Description Windows PowerShell Product Microsoft® Windows® Operating System Company Microsoft Corporation OriginalFileName PowerShell.EXE CommandLine "C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy Bypass -Command Get-Date CurrentDirectory C:\WINDOWS\system32\ User Windows_Lab\ergin LogonGuid {cc60d22a-7c45-693e-560e-030000000000} LogonId 0x30e56 TerminalSessionId 1 IntegrityLevel High Hashes MD5=A97E6573B97B44C96122BFA543A82EA1,SHA256=0FF6F2C94BC7E2833A5F7E16DE1622E5DBA70396F31C7D5F56381870317E8C46,IMPHASH=AFACF6DC9041114B198160AAB4D0AE77 ParentProcessGuid {cc60d22a-7d94-693e-3b01-000000000c00} ParentProcessId 9452 ParentImage C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe ParentCommandLine "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" ParentUser Windows_Lab\ergin
